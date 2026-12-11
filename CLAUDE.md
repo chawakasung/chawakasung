@@ -35,6 +35,8 @@ not load from `file://`. The vision path has only been tested against a mocked A
 ```
 CLAUDE.md                              this file
 docs/roche-image-sources-tb-igra.md    catalogue of Roche image sources for the topic
+docs/cobas-5800/                       interactive hotspot PDF of the cobas 5800 + its generator
+                                       (python3 make_explore_pdf.py; needs reportlab, Pillow)
 app/index.html                         OFC Illustrate Composer (static web app)
 app/vendor/                            pdf.js 3.11.174 (reads .ai) and the bundled Anthropic SDK
 skills-lock.json                       skill manifest (source + path + hash per skill)
